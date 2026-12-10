@@ -1,54 +1,34 @@
-# Remotion video
+# Dertli Dolap — Yunus Emre'nin Hayat Hikâyesi (5 Dakikalık Belgesel Video)
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Nezihe Araz'ın 1961 yılında yayımlanan **"Dertli Dolap: Yunus Emre'nin Hayat Hikâyesi"** adlı eserinden ilhamla hazırlanmış, Remotion tabanlı 5 dakikalık (1080p, 30 fps) Türkçe seslendirmeli ve altyazılı belgesel video projesi.
 
-Welcome to your Remotion project!
+## Belgeselin Yapısı (Nezihe Araz — *Dertli Dolap*)
 
-## Commands
+Nezihe Araz'ın kitabındaki üçlü tasavvufî seyr-i sülûk düzenine sadık kalınarak 10 sahnede kurgulanmıştır:
 
-**Install Dependencies**
+1. **Önsöz • Dertli Dolap:** Bülbül Hanım'ın beşik hatırası ve 13. yüzyıl Anadolu'su
+2. **I. Bölüm • Cünûn:** Sarıköy'de kıtlık ve ilk arayış
+3. **I. Bölüm • Cünûn:** Hacı Bektaş-ı Veli dergâhı — *Buğday mı, nefes mi?*
+4. **II. Bölüm • Fünûn:** Tapduk Emre'nin kapısında kırk yıl düz odun
+5. **II. Bölüm • Fünûn:** Dergâhtan kaçış ve mağaradaki iki derviş menkıbesi
+6. **II. Bölüm • Fünûn:** Eşikte vuslat — *"Bizim Yunus!"* ve kilidin açılışı
+7. **III. Bölüm • Sükûn:** Konya'da Hz. Mevlâna ile gönül buluşması
+8. **III. Bölüm • Sükûn:** Anadolu'yu gezen sevgi ve barış ozanı
+9. **III. Bölüm • Sükûn:** Molla Kasım ve ölümsüz şiirlerin sırrı
+10. **Final • Vuslat ve Sonsuzluk:** *"Sevelim, sevilelim, dünya kimseye kalmaz."*
 
-```console
-npm i --loglevel=error
-```
+## Çalıştırma ve Render
 
-**Start Preview**
+```bash
+# Bağımlılıkları yükle
+npm install
 
-```console
+# Seslendirme, altyazı zamanlamaları ve fon müziğini yeniden üret
+python3 scripts/generate_assets.py
+
+# Remotion Studio önizlemesini aç
 npm run dev
+
+# MP4 olarak dışa aktar
+npx remotion render YunusEmreDertliDolap out/yunus-emre-dertli-dolap.mp4
 ```
-
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).

@@ -1,0 +1,586 @@
+{
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "transitionFrames": 20,
+  "totalFrames": 7800,
+  "totalDurationSec": 325.0,
+  "musicFile": "audio/ambient_music.mp3",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "index": 1,
+      "chapter": "ÖNSÖZ • DERTLİ DOLAP",
+      "title": "Dertli Dolap ve Bir Beşiğin Türküsü",
+      "subtitleYear": "13. Yüzyıl Anadolu’su — Nezihe Araz’ın Kaleminden",
+      "image": "images/scene_01.jpg",
+      "audio": "audio/scene_01.mp3",
+      "quote": "Benim adım dertli dolap,\nSuyum akar yalap yalap,\nBöyle emreylemiş Çalap,\nDerdim vardır inilerim.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.09,
+        "startX": 0,
+        "endX": -24,
+        "startY": 0,
+        "endY": -10
+      },
+      "audioStartFrame": 42,
+      "audioDurationSec": 30.929,
+      "durationInFrames": 815,
+      "durationSec": 33.958,
+      "captions": [
+        {
+          "text": "Nezihe Araz, 1961'de yayımlanan Dertli Dolap eserine bir beşik hatırasıyla başlar.",
+          "startFrame": 42,
+          "endFrame": 221
+        },
+        {
+          "text": "Büyükannesi Bülbül Hanım'ın beşiğini sallarken okuduğu o yanık Yunus ilahisi,",
+          "startFrame": 242,
+          "endFrame": 367
+        },
+        {
+          "text": "bir ömür yüreğinde döner.",
+          "startFrame": 378,
+          "endFrame": 416
+        },
+        {
+          "text": "13. yüzyılın kıtlık ve ayrılıklarla sarsılan Anadolu’sunda gönülleri birleştiren",
+          "startFrame": 438,
+          "endFrame": 570
+        },
+        {
+          "text": "Yunus Emre’nin ömrü Nezihe Araz'ın kaleminde üç menzilde anlatılır.",
+          "startFrame": 570,
+          "endFrame": 687
+        }
+      ],
+      "video": "video/scene_01.mp4"
+    },
+    {
+      "id": "scene_02",
+      "index": 2,
+      "chapter": "I. BÖLÜM • CÜNÛN",
+      "title": "“Allah’ım, Varsan Bana Varlığını Bildir!”",
+      "subtitleYear": "Sarıköy’de Kıtlık ve İlk Büyük Dönüm Noktası",
+      "image": "images/scene_02.jpg",
+      "audio": "audio/scene_02.mp3",
+      "quote": "“Allah’ım, varsan\nbana varlığını bildir!”\n\nAşkın aldı benden beni,\nBana seni gerek seni.",
+      "quoteSource": "Dertli Dolap — Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.08,
+        "endScale": 1.0,
+        "startX": -18,
+        "endX": 18,
+        "startY": -6,
+        "endY": 6
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 30.642,
+      "durationInFrames": 782,
+      "durationSec": 32.583,
+      "captions": [
+        {
+          "text": "İlk bölüm olan Cünûn, Yunus’un en derin iç fırtınasıyla başlar. Kuraklığın kavurduğu Sarıköy'de toprağını süren genç Yunus,",
+          "startFrame": 38,
+          "endFrame": 235
+        },
+        {
+          "text": "yalnızca kıtlığın değil, yüreğini yakan büyük bir arayışın pençesindedir.",
+          "startFrame": 245,
+          "endFrame": 354
+        },
+        {
+          "text": "Bir gece gökyüzüne dönüp bütün benliğiyle haykırır: Allah'ım, varsan, bana varlığını bildir.",
+          "startFrame": 369,
+          "endFrame": 539
+        },
+        {
+          "text": "Nezihe Araz'ın kaleminde bu sarsıcı yakarış Yunus'u",
+          "startFrame": 564,
+          "endFrame": 650
+        },
+        {
+          "text": "hakikat yolculuğuna çıkaran ilk büyük dönüm noktasıdır.",
+          "startFrame": 650,
+          "endFrame": 741
+        }
+      ],
+      "quoteSide": "left",
+      "video": "video/scene_02.mp4"
+    },
+    {
+      "id": "scene_03",
+      "index": 3,
+      "chapter": "I. BÖLÜM • CÜNÛN",
+      "title": "Hacı Bektaş-ı Veli: Nefes mi, Buğday mı?",
+      "subtitleYear": "Sulucakarahöyük Dergâhı — İkinci Büyük Dönüm Noktası",
+      "image": "images/scene_03.jpg",
+      "audio": "audio/scene_03.mp3",
+      "quote": "“Nefes mi istersin Yunus,\nyoksa buğday mı?”\n\n“Senin kilidini Tapduk Emre’ye verdik.”",
+      "quoteSource": "Hacı Bektaş-ı Veli — Dertli Dolap",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.08,
+        "startX": 14,
+        "endX": -18,
+        "startY": 4,
+        "endY": -8
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 38.74,
+      "durationInFrames": 976,
+      "durationSec": 40.667,
+      "captions": [
+        {
+          "text": "İkinci büyük dönüm noktası, Hacı Bektaş-ı Veli Hazretleri’nin huzurunda yaşanır.",
+          "startFrame": 25,
+          "endFrame": 146
+        },
+        {
+          "text": "Köyünün açlığına çare arayan Yunus, dağlardan topladığı alıçları dergâha getirir.",
+          "startFrame": 162,
+          "endFrame": 290
+        },
+        {
+          "text": "Hünkâr, ona derin bir nazarla hitap eder.",
+          "startFrame": 303,
+          "endFrame": 369
+        },
+        {
+          "text": "Her alıcına nefes mi istersin, yoksa buğday mı?",
+          "startFrame": 387,
+          "endFrame": 463
+        },
+        {
+          "text": "Yunus üç kez, ben nefesi neyleyeyim, bana buğday gerek, der.",
+          "startFrame": 479,
+          "endFrame": 596
+        },
+        {
+          "text": "Hünkâr, her çekirdeğe on nefes önerse de o buğdayı seçer.",
+          "startFrame": 612,
+          "endFrame": 720
+        },
+        {
+          "text": "Fakat yolda pişman olup geri koştuğunda, Hacı Bektaş gülümser.",
+          "startFrame": 731,
+          "endFrame": 824
+        },
+        {
+          "text": "Geç kaldın Yunus, senin kilidini Tapduk Emre'ye verdik.",
+          "startFrame": 837,
+          "endFrame": 934
+        }
+      ],
+      "video": "video/scene_03.mp4"
+    },
+    {
+      "id": "scene_04",
+      "index": 4,
+      "chapter": "II. BÖLÜM • FÜNÛN",
+      "title": "Tapduk’un Kapısında Kırk Yıl Düz Odun",
+      "subtitleYear": "Nefisle Mücadele ve Olgunlaşma",
+      "image": "images/scene_04.jpg",
+      "audio": "audio/scene_04.mp3",
+      "quote": "Tapduk’un tapusunda,\nKul olduk kapusunda,\nYunus miskin çiğ idik,\nPiştik elhamdülillah.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.06,
+        "endScale": 1.0,
+        "startX": -16,
+        "endX": 20,
+        "startY": 0,
+        "endY": -10
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 31.634,
+      "durationInFrames": 806,
+      "durationSec": 33.583,
+      "captions": [
+        {
+          "text": "İkinci bölüm olan Fünûn, Yunus'un nefsiyle yüzleştiği kırk yıllık dergâh çilesidir.",
+          "startFrame": 27,
+          "endFrame": 166
+        },
+        {
+          "text": "Tapduk Emre'nin kapısına sığınan Yunus, kırk yıl boyunca ormandan dergâha odun taşır.",
+          "startFrame": 183,
+          "endFrame": 320
+        },
+        {
+          "text": "Sırtındaki odunların içinde tek bir eğri dal bile bulunmaz.",
+          "startFrame": 335,
+          "endFrame": 426
+        },
+        {
+          "text": "Şeyhi sırrını sorduğunda o ölümsüz cevabı verir.",
+          "startFrame": 441,
+          "endFrame": 526
+        },
+        {
+          "text": "Sultanım, senin kapından eğri odun bile giremez.",
+          "startFrame": 526,
+          "endFrame": 627
+        },
+        {
+          "text": "Çiğ giren Yunus, sabır ve doğruluk ocağında yavaş yavaş pişer.",
+          "startFrame": 649,
+          "endFrame": 766
+        }
+      ],
+      "video": "video/scene_04.mp4"
+    },
+    {
+      "id": "scene_05",
+      "index": 5,
+      "chapter": "II. BÖLÜM • FÜNÛN",
+      "title": "Dergâhtan Kaçış ve Mağaradaki Sır",
+      "subtitleYear": "Şüphe, Dua ve Uyanış",
+      "image": "images/scene_05.jpg",
+      "audio": "audio/scene_05.mp3",
+      "quote": "İlim ilim bilmektir,\nİlim kendin bilmektir.\nSen kendini bilmezsin,\nYa nice okumaktır.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.09,
+        "startX": -10,
+        "endX": 14,
+        "startY": 8,
+        "endY": -8
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 31.608,
+      "durationInFrames": 805,
+      "durationSec": 33.542,
+      "captions": [
+        {
+          "text": "Bir gün nefsi fısıldar ve Yunus, gönlümün kilidi açılmadı diyerek dergâhtan ayrılır.",
+          "startFrame": 24,
+          "endFrame": 180
+        },
+        {
+          "text": "Bir dağ mağarasında iki dervişle buluşur.",
+          "startFrame": 195,
+          "endFrame": 260
+        },
+        {
+          "text": "Her gece biri dua eder, önlerine gayptan sofra iner.",
+          "startFrame": 273,
+          "endFrame": 356
+        },
+        {
+          "text": "Sıra Yunus’a gelince ağlayarak,",
+          "startFrame": 356,
+          "endFrame": 414
+        },
+        {
+          "text": "Bunlar kimin hürmetine dua ediyorsa, onun hürmetine sofra gönder Allah'ım, der.",
+          "startFrame": 423,
+          "endFrame": 553
+        },
+        {
+          "text": "İki sofra birden iner. Dervişler sırrı açıklar.",
+          "startFrame": 571,
+          "endFrame": 651
+        },
+        {
+          "text": "Biz, Tapduk'un kapısındaki Yunus hürmetine dua ediyorduk.",
+          "startFrame": 668,
+          "endFrame": 763
+        }
+      ],
+      "video": "video/scene_05.mp4"
+    },
+    {
+      "id": "scene_06",
+      "index": 6,
+      "chapter": "II. BÖLÜM • FÜNÛN",
+      "title": "Eşikte Vuslat: Bizim Yunus!",
+      "subtitleYear": "Kilidin Açıldığı Sabah",
+      "image": "images/scene_06.jpg",
+      "audio": "audio/scene_06.mp3",
+      "quote": "Bir ben vardır bende benden içeri;\nSüleyman kuş dilin bilir dediler,\nSüleyman var Süleyman’dan içeri.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.07,
+        "endScale": 1.0,
+        "startX": 18,
+        "endX": -14,
+        "startY": -6,
+        "endY": 6
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 34.429,
+      "durationInFrames": 873,
+      "durationSec": 36.375,
+      "captions": [
+        {
+          "text": "Gözyaşlarıyla dergâha dönen Yunus, şeyhinin hanımına sığınır.",
+          "startFrame": 26,
+          "endFrame": 125
+        },
+        {
+          "text": "Ve onun yol göstermesiyle şafak vakti kapı eşiğine uzanır.",
+          "startFrame": 134,
+          "endFrame": 232
+        },
+        {
+          "text": "Gözleri görmeyen Tapduk Emre, sabah dışarı çıkarken ayağı ona takılır.",
+          "startFrame": 232,
+          "endFrame": 357
+        },
+        {
+          "text": "Bu eşikteki kimdir?",
+          "startFrame": 371,
+          "endFrame": 399
+        },
+        {
+          "text": "Yunus'tur, cevabını duyunca, kırk yıllık hasreti eriten o söz dökülür.",
+          "startFrame": 417,
+          "endFrame": 541
+        },
+        {
+          "text": "Bizim Yunus mu?",
+          "startFrame": 555,
+          "endFrame": 580
+        },
+        {
+          "text": "Çok geçmeden Tapduk ona seslenir.",
+          "startFrame": 598,
+          "endFrame": 648
+        },
+        {
+          "text": "Söyle Yunus, vaktin geldi, kilidin açıldı.",
+          "startFrame": 662,
+          "endFrame": 735
+        },
+        {
+          "text": "Ve Türkçenin en duru nefesi, çağlamaya başlar.",
+          "startFrame": 749,
+          "endFrame": 832
+        }
+      ],
+      "video": "video/scene_06.mp4"
+    },
+    {
+      "id": "scene_07",
+      "index": 7,
+      "chapter": "III. BÖLÜM • SÜKÛN",
+      "title": "Konya’da Mevlâna ile Gönül Buluşması",
+      "subtitleYear": "Anadolu’nun İki Büyük Güneşi",
+      "image": "images/scene_07.jpg",
+      "audio": "audio/scene_07.mp3",
+      "quote": "Ete kemiğe büründüm,\nYunus diye göründüm.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.08,
+        "startX": -18,
+        "endX": 16,
+        "startY": 4,
+        "endY": -6
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 28.108,
+      "durationInFrames": 721,
+      "durationSec": 30.042,
+      "captions": [
+        {
+          "text": "Artık üçüncü menzil olan Sükûn, yani olgunluk ve dinginlik çağıdır.",
+          "startFrame": 16,
+          "endFrame": 140
+        },
+        {
+          "text": "Anadolu yollarına çıkan Yunus, Konya'da Hazreti Mevlâna’yla buluşur.",
+          "startFrame": 157,
+          "endFrame": 259
+        },
+        {
+          "text": "Mesnevi’den beyitler dinledikten sonra sevgiyle gülümser.",
+          "startFrame": 271,
+          "endFrame": 361
+        },
+        {
+          "text": "Güzel söylemişsin üstadım, ama biraz uzatmışsın.",
+          "startFrame": 375,
+          "endFrame": 447
+        },
+        {
+          "text": "Ben olsam, ete kemiğe büründüm, Yunus diye göründüm, derdim.",
+          "startFrame": 460,
+          "endFrame": 565
+        },
+        {
+          "text": "Anadolu'nun bu iki güneşi aynı ilahi aşkı asırlara taşır.",
+          "startFrame": 580,
+          "endFrame": 683
+        }
+      ],
+      "video": "video/scene_07.mp4"
+    },
+    {
+      "id": "scene_08",
+      "index": 8,
+      "chapter": "III. BÖLÜM • SÜKÛN",
+      "title": "Anadolu’yu Gezen Sevgi ve Barış Ozanı",
+      "subtitleYear": "Gönüller Yapmaya Gelen Derviş",
+      "image": "images/scene_08.jpg",
+      "audio": "audio/scene_08.mp3",
+      "quote": "Ben gelmedim dava için,\nBenim işim sevi için,\nDost’un evi gönüllerdir,\nGönüller yapmağa geldim.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.08,
+        "endScale": 1.0,
+        "startX": -22,
+        "endX": 22,
+        "startY": -6,
+        "endY": 6
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 27.585,
+      "durationInFrames": 709,
+      "durationSec": 29.542,
+      "captions": [
+        {
+          "text": "Yunus Emre, elinde asası ve arı Türkçesi ile köy köy, diyar diyar Anadolu’yu gezer.",
+          "startFrame": 22,
+          "endFrame": 180
+        },
+        {
+          "text": "Kavgaların ortasında kibirden arınmayı, yaratılanı, Yaradan’dan ötürü hoş görmeyi öğretir.",
+          "startFrame": 193,
+          "endFrame": 343
+        },
+        {
+          "text": "Yetmiş iki millete bir gözle",
+          "startFrame": 356,
+          "endFrame": 413
+        },
+        {
+          "text": "bakmayan, hakikatte asidir, diyerek evrensel bir kardeşlik çağrısı yapar.",
+          "startFrame": 421,
+          "endFrame": 532
+        },
+        {
+          "text": "Onun sözü saraylara değil, doğrudan insanın yaralı gönlüne şifa olur.",
+          "startFrame": 544,
+          "endFrame": 665
+        }
+      ],
+      "video": "video/scene_08.mp4"
+    },
+    {
+      "id": "scene_09",
+      "index": 9,
+      "chapter": "III. BÖLÜM • SÜKÛN",
+      "title": "Molla Kasım ve Ölümsüz Şiirlerin Sırrı",
+      "subtitleYear": "Suya, Göğe ve İnsanlığa Kalan Söz",
+      "image": "images/scene_09.jpg",
+      "audio": "audio/scene_09.mp3",
+      "quote": "Derviş Yunus bu sözü\nEğri büğrü söyleme,\nSeni sîgaya çeker\nBir Molla Kasım gelir.",
+      "quoteSource": "Yunus Emre",
+      "kenBurns": {
+        "startScale": 1.0,
+        "endScale": 1.08,
+        "startX": 16,
+        "endX": -18,
+        "startY": 6,
+        "endY": -8
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 29.78,
+      "durationInFrames": 761,
+      "durationSec": 31.708,
+      "captions": [
+        {
+          "text": "Dertli Dolap’ın unutulmaz menkıbelerinden biri de, Molla Kasım'dır.",
+          "startFrame": 22,
+          "endFrame": 126
+        },
+        {
+          "text": "Yunus'un şiirlerini inceleyen katı zahit, anlamadığı bin şiiri yakar, binini ırmağa atar.",
+          "startFrame": 138,
+          "endFrame": 296
+        },
+        {
+          "text": "Tam elindeki beyitte kendi adını görünce ürperir.",
+          "startFrame": 308,
+          "endFrame": 378
+        },
+        {
+          "text": "Seni sîgaya çeker, bir Molla Kasım gelir.",
+          "startFrame": 391,
+          "endFrame": 461
+        },
+        {
+          "text": "Pişmanlıkla diz çöken Molla Kasım, kalan bin şiiri saklar.",
+          "startFrame": 481,
+          "endFrame": 577
+        },
+        {
+          "text": "O günden beri bini melekler, bini balıklar, kalan bini de insanlar okur.",
+          "startFrame": 577,
+          "endFrame": 721
+        }
+      ],
+      "video": "video/scene_09.mp4"
+    },
+    {
+      "id": "scene_10",
+      "index": 10,
+      "chapter": "FİNAL • VUSLAT VE SONSUZLUK",
+      "title": "Ölen Hayvan İmiş, Âşıklar Ölmez",
+      "subtitleYear": "Nezihe Araz’ın Dertli Dolap Eserine Saygıyla",
+      "image": "images/scene_10.jpg",
+      "audio": "audio/scene_10.mp3",
+      "quote": "Sevelim, sevilelim,\nDünya kimseye kalmaz.\nÖlen hayvan imiş,\nÂşıklar ölmez.",
+      "quoteSource": "Yunus Emre (1240 – 1320)",
+      "kenBurns": {
+        "startScale": 1.06,
+        "endScale": 1.0,
+        "startX": 0,
+        "endX": 0,
+        "startY": 10,
+        "endY": -10
+      },
+      "audioStartFrame": 16,
+      "audioDurationSec": 26.331,
+      "durationInFrames": 732,
+      "durationSec": 30.5,
+      "captions": [
+        {
+          "text": "Ömrünün son demlerinde Sarıköy'e dönen Yunus, dostlarına huzurla veda eder.",
+          "startFrame": 22,
+          "endFrame": 137
+        },
+        {
+          "text": "Bugün Anadolu'nun ondan fazla şehrinde Yunus Emre'nin makamı vardır.",
+          "startFrame": 151,
+          "endFrame": 260
+        },
+        {
+          "text": "Çünkü milletimiz onu kendi kalbine gömmüştür.",
+          "startFrame": 272,
+          "endFrame": 347
+        },
+        {
+          "text": "Yedi yüz yıldır dönen o dertli dolap, bize hâlâ aynı hakikati fısıldıyor.",
+          "startFrame": 358,
+          "endFrame": 475
+        },
+        {
+          "text": "Gelin tanış olalım, işi kolay kılalım.",
+          "startFrame": 490,
+          "endFrame": 548
+        },
+        {
+          "text": "Sevelim, sevilelim. Dünya kimseye kalmaz.",
+          "startFrame": 548,
+          "endFrame": 639
+        }
+      ]
+    }
+  ]
+}
