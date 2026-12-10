@@ -174,7 +174,7 @@ SCENES = [
         "narration": (
             "Yunus Emre, elinde asası ve arı Türkçesiyle köy köy, diyar diyar Anadolu’yu gezer. "
             "Kavgaların ortasında kibirden arınmayı, yaratılanı Yaradan’dan ötürü hoş görmeyi öğretir. "
-            "Yetmiş iki millete bir gözle bakmayan, hakikatte asidir diyerek evrensel bir kardeşlik çağrısı yapar. "
+            "Yetmiş iki millete bir gözle bakmayan, hakikatte âsidir diyerek evrensel bir kardeşlik çağrısı yapar. "
             "Onun sözü saraylara değil, doğrudan insanın yaralı gönlüne şifa olur."
         ),
     },

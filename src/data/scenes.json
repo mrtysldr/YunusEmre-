@@ -56,7 +56,11 @@
           "endFrame": 687
         }
       ],
-      "video": "video/scene_01.mp4"
+      "video": "video/scene_01.mp4",
+      "extraImages": [
+        "images/scene_01_b.jpg",
+        "images/scene_01_c.jpg"
+      ]
     },
     {
       "id": "scene_02",
@@ -108,7 +112,11 @@
         }
       ],
       "quoteSide": "left",
-      "video": "video/scene_02.mp4"
+      "video": "video/scene_02.mp4",
+      "extraImages": [
+        "images/scene_02_b.jpg",
+        "images/scene_02_c.jpg"
+      ]
     },
     {
       "id": "scene_03",
@@ -174,7 +182,12 @@
           "endFrame": 934
         }
       ],
-      "video": "video/scene_03.mp4"
+      "video": "video/scene_03.mp4",
+      "extraImages": [
+        "images/scene_03_b.jpg",
+        "images/scene_03.jpg",
+        "images/scene_03_c.jpg"
+      ]
     },
     {
       "id": "scene_04",
@@ -230,7 +243,11 @@
           "endFrame": 766
         }
       ],
-      "video": "video/scene_04.mp4"
+      "video": "video/scene_04.mp4",
+      "extraImages": [
+        "images/scene_04_b.jpg",
+        "images/scene_04_c.jpg"
+      ]
     },
     {
       "id": "scene_05",
@@ -291,7 +308,11 @@
           "endFrame": 763
         }
       ],
-      "video": "video/scene_05.mp4"
+      "video": "video/scene_05.mp4",
+      "extraImages": [
+        "images/scene_05_b.jpg",
+        "images/scene_05_c.jpg"
+      ]
     },
     {
       "id": "scene_06",
@@ -362,7 +383,11 @@
           "endFrame": 832
         }
       ],
-      "video": "video/scene_06.mp4"
+      "video": "video/scene_06.mp4",
+      "extraImages": [
+        "images/scene_06_b.jpg",
+        "images/scene_06_c.jpg"
+      ]
     },
     {
       "id": "scene_07",
@@ -418,7 +443,11 @@
           "endFrame": 683
         }
       ],
-      "video": "video/scene_07.mp4"
+      "video": "video/scene_07.mp4",
+      "extraImages": [
+        "images/scene_07_b.jpg",
+        "images/scene_07_c.jpg"
+      ]
     },
     {
       "id": "scene_08",
@@ -444,32 +473,31 @@
       "durationSec": 29.542,
       "captions": [
         {
-          "text": "Yunus Emre, elinde asası ve arı Türkçesi ile köy köy, diyar diyar Anadolu’yu gezer.",
-          "startFrame": 22,
-          "endFrame": 180
+          "text": "Yunus Emre, elinde asası ve arı Türkçesi ile köy köy,",
+          "startFrame": 16,
+          "endFrame": 131
         },
         {
-          "text": "Kavgaların ortasında kibirden arınmayı, yaratılanı, Yaradan’dan ötürü hoş görmeyi öğretir.",
-          "startFrame": 193,
-          "endFrame": 343
+          "text": "diyar diyar Anadolu’yu gezer, kavgaların ortasında kibirden arınmayı, yaratılanı, Yaradan’dan ötürü hoş görmeyi öğretir.",
+          "startFrame": 136,
+          "endFrame": 338
         },
         {
-          "text": "Yetmiş iki millete bir gözle",
-          "startFrame": 356,
-          "endFrame": 413
-        },
-        {
-          "text": "bakmayan, hakikatte asidir, diyerek evrensel bir kardeşlik çağrısı yapar.",
-          "startFrame": 421,
-          "endFrame": 532
+          "text": "Yetmiş iki millete bir gözle bakmayan, hakikatte âsidir, diyerek evrensel bir kardeşlik çağrısı yapar.",
+          "startFrame": 353,
+          "endFrame": 526
         },
         {
           "text": "Onun sözü saraylara değil, doğrudan insanın yaralı gönlüne şifa olur.",
-          "startFrame": 544,
-          "endFrame": 665
+          "startFrame": 538,
+          "endFrame": 661
         }
       ],
-      "video": "video/scene_08.mp4"
+      "video": "video/scene_08.mp4",
+      "extraImages": [
+        "images/scene_08.jpg",
+        "images/scene_01_c.jpg"
+      ]
     },
     {
       "id": "scene_09",
@@ -495,37 +523,36 @@
       "durationSec": 31.708,
       "captions": [
         {
-          "text": "Dertli Dolap’ın unutulmaz menkıbelerinden biri de, Molla Kasım'dır.",
-          "startFrame": 22,
-          "endFrame": 126
+          "text": "Dertli Dolap’ın unutulmaz menkıbelerinden biri de Molla Kasım’dır.",
+          "startFrame": 28,
+          "endFrame": 130
         },
         {
-          "text": "Yunus'un şiirlerini inceleyen katı zahit, anlamadığı bin şiiri yakar, binini ırmağa atar.",
-          "startFrame": 138,
-          "endFrame": 296
+          "text": "Yunus’un şiirlerini inceleyen katı zahit, anlamadığı bin şiiri yakar, binini ırmağa atar.",
+          "startFrame": 144,
+          "endFrame": 294
         },
         {
-          "text": "Tam elindeki beyitte kendi adını görünce ürperir.",
-          "startFrame": 308,
-          "endFrame": 378
+          "text": "Tam elindeki beyitte kendi adını görünce ürperir. Seni sîgaya çeker bir Molla Kasım gelir.",
+          "startFrame": 306,
+          "endFrame": 446
         },
         {
-          "text": "Seni sîgaya çeker, bir Molla Kasım gelir.",
-          "startFrame": 391,
-          "endFrame": 461
+          "text": "Pişmanlıkla diz çöken Molla Kasım kalan bin şiiri",
+          "startFrame": 446,
+          "endFrame": 557
         },
         {
-          "text": "Pişmanlıkla diz çöken Molla Kasım, kalan bin şiiri saklar.",
-          "startFrame": 481,
-          "endFrame": 577
-        },
-        {
-          "text": "O günden beri bini melekler, bini balıklar, kalan bini de insanlar okur.",
-          "startFrame": 577,
-          "endFrame": 721
+          "text": "saklar. O günden beri bini melekler, bini balıklar, kalan bini de insanlar okur.",
+          "startFrame": 571,
+          "endFrame": 689
         }
       ],
-      "video": "video/scene_09.mp4"
+      "video": "video/scene_09.mp4",
+      "extraImages": [
+        "images/scene_09_b.jpg",
+        "images/scene_09.jpg"
+      ]
     },
     {
       "id": "scene_10",

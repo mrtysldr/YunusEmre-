@@ -21,6 +21,7 @@ export type SceneData = {
   readonly subtitleYear: string;
   readonly image: string;
   readonly video?: string;
+  readonly extraImages?: readonly string[];
   readonly audio: string;
   readonly quote: string;
   readonly quoteSource: string;
