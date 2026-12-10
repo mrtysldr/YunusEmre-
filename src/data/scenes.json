@@ -495,8 +495,8 @@
       ],
       "video": "video/scene_08.mp4",
       "extraImages": [
-        "images/scene_08.jpg",
-        "images/scene_01_c.jpg"
+        "images/scene_08_b.jpg",
+        "images/scene_08_c.jpg"
       ]
     },
     {
@@ -551,7 +551,7 @@
       "video": "video/scene_09.mp4",
       "extraImages": [
         "images/scene_09_b.jpg",
-        "images/scene_09.jpg"
+        "images/scene_09_c.jpg"
       ]
     },
     {
