@@ -60,6 +60,20 @@
       "extraImages": [
         "images/scene_01_b.jpg",
         "images/scene_01_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_01.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_01_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_01_c.mp4"
+        }
       ]
     },
     {
@@ -116,6 +130,20 @@
       "extraImages": [
         "images/scene_02_b.jpg",
         "images/scene_02_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_02.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_02_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_02_c.mp4"
+        }
       ]
     },
     {
@@ -187,6 +215,24 @@
         "images/scene_03_b.jpg",
         "images/scene_03.jpg",
         "images/scene_03_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_03.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_03_b.mp4"
+        },
+        {
+          "type": "image",
+          "src": "images/scene_03.jpg"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_03_c.mp4"
+        }
       ]
     },
     {
@@ -247,6 +293,20 @@
       "extraImages": [
         "images/scene_04_b.jpg",
         "images/scene_04_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_04.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_04_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_04_c.mp4"
+        }
       ]
     },
     {
@@ -312,6 +372,20 @@
       "extraImages": [
         "images/scene_05_b.jpg",
         "images/scene_05_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_05.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_05_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_05_c.mp4"
+        }
       ]
     },
     {
@@ -387,6 +461,20 @@
       "extraImages": [
         "images/scene_06_b.jpg",
         "images/scene_06_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_06.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_06_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_06_c.mp4"
+        }
       ]
     },
     {
@@ -447,6 +535,20 @@
       "extraImages": [
         "images/scene_07_b.jpg",
         "images/scene_07_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_07.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_07_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_07_c.mp4"
+        }
       ]
     },
     {
@@ -497,6 +599,20 @@
       "extraImages": [
         "images/scene_08_b.jpg",
         "images/scene_08_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_08.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_08_b.mp4"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_08_c.mp4"
+        }
       ]
     },
     {
@@ -552,6 +668,20 @@
       "extraImages": [
         "images/scene_09_b.jpg",
         "images/scene_09_c.jpg"
+      ],
+      "clips": [
+        {
+          "type": "video",
+          "src": "video/scene_09.mp4"
+        },
+        {
+          "type": "image",
+          "src": "images/scene_09_b.jpg"
+        },
+        {
+          "type": "video",
+          "src": "video/scene_09_c.mp4"
+        }
       ]
     },
     {

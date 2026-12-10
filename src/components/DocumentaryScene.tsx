@@ -5,6 +5,7 @@ import {
   Easing,
   Img,
   OffthreadVideo,
+  Sequence,
   interpolate,
   staticFile,
   useCurrentFrame,
@@ -18,9 +19,10 @@ const AnimatedBackdrop: React.FC<{
   readonly image: string;
   readonly video?: string;
   readonly extraImages?: readonly string[];
+  readonly clips?: SceneData["clips"];
   readonly kenBurns: SceneData["kenBurns"];
   readonly durationInFrames: number;
-}> = ({ image, video, extraImages, kenBurns, durationInFrames }) => {
+}> = ({ image, video, extraImages, clips, kenBurns, durationInFrames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const progress = interpolate(frame, [0, durationInFrames], [0, 1], {
@@ -35,9 +37,101 @@ const AnimatedBackdrop: React.FC<{
   const tx = interpolate(progress, [0, 1], [kenBurns.startX, kenBurns.endX]);
   const ty = interpolate(progress, [0, 1], [kenBurns.startY, kenBurns.endY]);
 
-  const hasSequence = Boolean(video && extraImages && extraImages.length > 0);
-  const videoFrames = Math.round(9.8 * fps); // 10s clip, start crossfade at 9.2s
   const fadeFrames = Math.round(0.75 * fps); // 18 frames smooth crossfade
+
+  const renderClips = () => {
+    const items = clips ?? [];
+    const slotLen = durationInFrames / items.length;
+
+    return (
+      <>
+        {items.map((item, idx) => {
+          const slotStart =
+            idx === 0 ? 0 : Math.max(0, Math.floor(idx * slotLen - fadeFrames));
+          const slotEnd =
+            idx === items.length - 1
+              ? durationInFrames
+              : Math.ceil((idx + 1) * slotLen);
+          const slotDur = Math.max(1, slotEnd - slotStart);
+          const slotDurSec = slotDur / fps;
+
+          const fadeIn =
+            idx === 0
+              ? 1
+              : interpolate(
+                  frame,
+                  [slotStart, slotStart + fadeFrames],
+                  [0, 1],
+                  { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+                );
+          const fadeOut =
+            idx === items.length - 1
+              ? 1
+              : interpolate(
+                  frame,
+                  [slotEnd - fadeFrames, slotEnd],
+                  [1, 0],
+                  { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+                );
+
+          const localP = interpolate(frame, [slotStart, slotEnd], [0, 1], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          });
+          const dir = idx % 2 === 0 ? 1 : -1;
+          const s = interpolate(
+            localP,
+            [0, 1],
+            dir > 0 ? [1.0, 1.07] : [1.07, 1.0],
+          );
+          const x = interpolate(localP, [0, 1], [-14 * dir, 14 * dir]);
+
+          // 10s AI clips: slow gently if slot > 9.9s so it never freezes or loops
+          const rate =
+            slotDurSec > 9.9 ? Math.max(0.65, 9.9 / slotDurSec) : 1;
+
+          return (
+            <Sequence
+              key={`${item.src}-${idx}`}
+              from={slotStart}
+              durationInFrames={slotDur}
+              layout="none"
+            >
+              <AbsoluteFill style={{ opacity: fadeIn * fadeOut }}>
+                {item.type === "video" ? (
+                  <OffthreadVideo
+                    src={staticFile(item.src)}
+                    muted
+                    playbackRate={rate}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                    }}
+                  />
+                ) : (
+                  <Img
+                    src={staticFile(item.src)}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      scale: String(s),
+                      translate: `${x}px 0px`,
+                    }}
+                  />
+                )}
+              </AbsoluteFill>
+            </Sequence>
+          );
+        })}
+      </>
+    );
+  };
+
+  const hasClips = Boolean(clips && clips.length > 0);
+  const hasSequence = Boolean(video && extraImages && extraImages.length > 0);
+  const videoFrames = Math.round(9.8 * fps);
 
   const renderSequence = () => {
     const imgs = extraImages ?? [];
@@ -129,7 +223,9 @@ const AnimatedBackdrop: React.FC<{
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#0E0B08" }}>
-      {hasSequence ? (
+      {hasClips ? (
+        renderClips()
+      ) : hasSequence ? (
         renderSequence()
       ) : video ? (
         <OffthreadVideo
@@ -684,6 +780,7 @@ export const DocumentaryScene: React.FC<{
         image={scene.image}
         video={scene.video}
         extraImages={scene.extraImages}
+        clips={scene.clips}
         kenBurns={scene.kenBurns}
         durationInFrames={scene.durationInFrames}
       />

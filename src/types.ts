@@ -13,6 +13,11 @@ export type KenBurnsConfig = {
   readonly endY: number;
 };
 
+export type ClipItem = {
+  readonly type: "video" | "image";
+  readonly src: string;
+};
+
 export type SceneData = {
   readonly id: string;
   readonly index: number;
@@ -22,6 +27,7 @@ export type SceneData = {
   readonly image: string;
   readonly video?: string;
   readonly extraImages?: readonly string[];
+  readonly clips?: readonly ClipItem[];
   readonly audio: string;
   readonly quote: string;
   readonly quoteSource: string;
